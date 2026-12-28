@@ -1,7 +1,7 @@
 [
   {
-    "repository": "diting",
+    "repository": "platform_vendor_xiaomi_miuicamera-diting",
     "target_path": "vendor/xiaomi/miuicamera-diting",
-    "branch": "vendor-miuicamera"
+    "branch": "17-5.10"
   }
 ]
